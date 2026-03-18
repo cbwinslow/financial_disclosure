@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+venv/
+venv310/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# Data files (large bulk data)
+data/fec_bulk/*.zip
+data/fec_bulk/extracted/
+
+# Test results
+*_results.json
+
+# OS
+.DS_Store
+Thumbs.db

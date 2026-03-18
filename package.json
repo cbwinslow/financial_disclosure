@@ -1,0 +1,25 @@
+{
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "@types/node": "^25.5.0",
+    "@utcp/code-mode-mcp": "^1.2.0",
+    "axios": "^1.13.6",
+    "puppeteer": "^24.39.1",
+    "typescript": "^5.9.3"
+  },
+  "name": "financial_disclosure",
+  "version": "1.0.0",
+  "description": "A comprehensive system for analyzing government financial disclosures and detecting potential fraud patterns using advanced data processing and machine learning techniques.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
